@@ -1,0 +1,238 @@
+
+/* ==============================
+   MEDIQ - SMART HOSPITAL SYSTEM
+   ============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f3f6fb;
+    color: #263449;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #075985, #0e7490);
+    color: white;
+    padding: 28px 7%;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 15px;
+    margin-top: 4px;
+    color: #e0f2fe;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: white;
+    padding: 15px 7%;
+    display: flex;
+    gap: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav button {
+    background: transparent;
+    border: none;
+    color: #334155;
+    padding: 11px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 32px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 25px rgba(15, 23, 42, 0.06);
+}
+
+.hidden {
+    display: none !important;
+}
+
+section h2 {
+    color: #075985;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+section > p {
+    color: #64748b;
+    margin-bottom: 22px;
+}
+
+/* REGISTRATION FORM */
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 22px;
+    margin-top: 25px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    align-self: end;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fff;
+    color: #334155;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2,132,199,0.12);
+}
+
+/* FORM BUTTON */
+
+form button {
+    grid-column: 1 / -1;
+    margin-top: 15px;
+    padding: 14px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+form button:hover {
+    background: #0369a1;
+}
+
+/* OP CONFIRMATION */
+
+.confirmation {
+    margin-top: 30px;
+    padding: 28px;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 12px;
+}
+
+.confirmation h2 {
+    color: #0369a1;
+    margin-bottom: 15px;
+}
+
+.confirmation p {
+    margin: 10px 0;
+    color: #334155;
+    font-size: 15px;
+}
+
+.confirmation hr {
+    border: none;
+    border-top: 1px solid #bae6fd;
+    margin: 18px 0;
+}
+
+.confirmation h2:last-of-type {
+    background: #075985;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 9px;
+    margin-top: 20px;
+}
+
+#qrcode {
+    width: fit-content;
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+}
+
+.confirmation > p:last-child {
+    text-align: center;
+    font-size: 13px;
+}
+
+/* STAFF DASHBOARD */
+
+#doctor {
+    min-height: 250px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 22px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav {
+        padding: 12px 18px;
+        flex-wrap: wrap;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 22px 17px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    form button {
+        grid-column: 1;
+    }
+}
